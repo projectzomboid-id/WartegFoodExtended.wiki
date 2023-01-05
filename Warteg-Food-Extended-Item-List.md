@@ -1,5 +1,3 @@
-# WartegFoodExtended wiki!
-
 ### Item List
 * WartegFoodExtended.Indomie_Original_Boxed
 * WartegFoodExtended.Indomie_Original
